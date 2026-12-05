@@ -6,9 +6,12 @@
     if (tag === 'zh' || /^zh-(hans|cn|sg)(-|$)/.test(tag)) return 'zh-Hans';
     return 'en';
   };
-  const lang = normalize(requested === null ? navigator.language : requested);
+  const sections = [...document.querySelectorAll('[data-lang]')];
+  const available = language => sections.some(section => section.dataset.lang === language);
+  const preferred = normalize(requested === null ? navigator.language : requested);
+  const lang = available(preferred) ? preferred : preferred === 'zh-Hant' && available('zh-Hans') ? 'zh-Hans' : 'en';
   document.documentElement.lang = lang;
-  document.querySelectorAll('[data-lang]').forEach(section => { section.hidden = section.dataset.lang !== lang; });
+  sections.forEach(section => { section.hidden = section.dataset.lang !== lang; });
   const heading = document.querySelector('[data-lang="' + lang + '"] h1');
   if (heading) document.title = document.body.dataset.product + ' · ' + heading.textContent;
   document.querySelectorAll('[data-policy]').forEach(link => {
