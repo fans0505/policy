@@ -22,89 +22,69 @@
     <article>
       <div data-lang="en" lang="en">
         <header><h1>Privacy Policy</h1><p class="meta">Reelpetal · December 5, 2026</p></header>
-        <p class="note">Local splitting is the default. You can import and practise with a video on your device. Each time you choose AI splitting, we ask for permission before sending material from that video to external services.</p>
+        <p class="note">Reelpetal works on your device. The App Store release collects no data through the app.</p>
 
-        <h2>Your local library</h2>
-        <p>Reelpetal copies the video you select into the app. The video, cover, captions, timestamps, edits and practice progress are saved in the app’s library. AI imports can also save transcript and visual-analysis results locally so completed steps can be reused. Local splitting analyses sound and scene changes on your device. If you choose Apple speech recognition, it runs only on devices that can recognise the speech locally. You can also import SRT or VTT subtitles and edit segments manually.</p>
+        <h2>Your library</h2>
+        <p>Reelpetal copies the video you select in Photos to its library. The app stores this copy, its cover, subtitles, segment times, edits and practice progress on your device. Splitting and optional Apple speech recognition run on the device. You can also select an SRT or VTT subtitle file to import, or enter subtitles yourself.</p>
 
-        <h2>What AI import sends</h2>
-        <ul>
-          <li><strong>Transcription.</strong> To create timed subtitles, the app sends short, overlapping audio clips from your video. Together these clips can contain all the speech in the video.</li>
-          <li><strong>Visual analysis.</strong> To identify what is being discussed on screen, it sends up to eight still frames and their timestamps. Anything visible in those frames, including people or text, can be processed.</li>
-          <li><strong>Splitting.</strong> To suggest segment boundaries and titles, it sends the video duration, timestamped subtitle sentences and available visual observations.</li>
-        </ul>
-        <p>The original video file stays on your device. Processing can include other people’s voices, faces or personal information. Only authorise AI import for material you have permission to share.</p>
+        <h2>Permissions and deletion</h2>
+        <p>To change speech recognition permission, open Settings → Privacy &amp; Security → Speech Recognition. You can still split and play videos, edit text and import subtitles without that permission.</p>
+        <p>Delete a project to remove its local video copy, cover, subtitles, edits and related caches. The original in Photos and your source subtitle file remain yours to manage. Deleting the app removes its local library. Manage device backups in your device or backup service settings.</p>
 
-        <h2>Who processes AI requests</h2>
-        <p>Our Fains gateway runs on Cloudflare. It normally sends the material needed for each task to OpenAI. If that route is unavailable or a request fails, the same material may also go to OpenRouter and a model provider it selects. Current eligible providers include Google Vertex AI for visual analysis and subtitle splitting, and DeepInfra, Prime Intellect or Groq for transcription. These services may process information outside your country.</p>
-        <p>We do not opt in to sharing your AI inputs or outputs for voluntary model training. On OpenAI’s standard API, abuse-monitoring logs for visual analysis and splitting may include inputs and outputs. OpenAI normally keeps those logs for up to 30 days. It may retain them longer if the law requires it or if longer retention is reasonably necessary to protect its services or others from harm. OpenAI lists no abuse-log or application-state retention for its audio transcription endpoint. Images flagged as potentially depicting child sexual abuse may be retained for human review and legal obligations. <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI data controls</a>.</p>
-        <p>For the OpenRouter route, the gateway requires zero-data-retention endpoints and disallows provider data collection. Temporary in-memory processing and legally required safety handling can still apply. <a href="https://openrouter.ai/docs/guides/features/zdr">OpenRouter retention policy</a>.</p>
+        <div class="contact">
+          <h2>Contact</h2>
+          <p>Email us with privacy questions or to request access, correction or deletion. We use the email address and details you choose to provide to respond, and retain them as needed to resolve your request or meet legal obligations.</p>
+          <a class="email" href="mailto:928669937@qq.com?subject=Reelpetal%20privacy">928669937@qq.com</a>
+        </div>
 
-        <h2>Security and service records</h2>
-        <p>Apple App Attest verifies genuine app installations. The gateway keeps an installation credential and verification counter for future requests. To secure the service, enforce limits and troubleshoot errors, it handles connection information, request identifiers, timestamps, operation names, outcomes and usage counts. Its daily quota records are scheduled for deletion about 48 hours after their last activity. We do not save your audio, frames, subtitles or AI results in the gateway’s database or application logs. We do not sell this information or use it for advertising.</p>
-
-        <h2>Your choices and deletion</h2>
-        <p>Before starting AI import, you can turn off consent, choose local splitting or cancel. During AI import, use “停止 AI 处理” (Stop AI processing) to stop further uploads. Requests already received by a provider may finish and remain subject to its retention rules. A new import asks again. You can keep using local playback, splitting and subtitle editing.</p>
-        <p>Deleting a project in the library removes its saved video copy, project records and local AI caches for transcription and visual analysis. The original in Photos or Files remains under your control. Deleting the app removes its local project data. Any device backups are managed through your device or backup provider.</p>
-        <div class="contact"><h2>Contact</h2><p>For questions about this policy or requests to access, correct or delete information held by the developer, contact the Reelpetal developer listed on the App Store. If available, include the request date or identifier so we can locate service records. Please leave private videos out of your email.</p><a class="email" href="mailto:928669937@qq.com?subject=Reelpetal%20privacy">928669937@qq.com</a></div>
+        <details>
+          <summary>Earlier TestFlight builds</summary>
+          <p>If you used optional cloud processing in an earlier internal test build, its <a href="https://github.com/fans0505/policy/blob/afc767eb8b9386ace388f8deb995132f026bada6/reelpetal_privacy_policy.html">previous privacy notice</a> still applies to data sent at that time. Email us about those records. An approximate date or request ID can help us find them.</p>
+        </details>
       </div>
-
       <div data-lang="zh-Hans" lang="zh-Hans" hidden>
         <header><h1>隐私政策</h1><p class="meta">拾帧 · 2026 年 12 月 5 日</p></header>
-        <p class="note">拾帧默认使用本地分割。你可以在设备上导入视频、分段和练习。每次选择 AI 智能分割时，App 都会先征求本次同意，再向外部服务发送这个视频的相关内容。</p>
+        <p class="note">拾帧在设备上处理视频。App Store 版不通过 App 收集数据。</p>
 
-        <h2>本地片库</h2>
-        <p>拾帧将你选中的视频复制到 App。视频、封面、字幕、时间戳、编辑内容和练习进度保存在本机片库。AI 导入也会将已完成的转录和画面分析结果缓存在本机，方便继续使用。本地分割在设备上分析声音和画面变化。可选的 Apple 语音识别仅在设备支持端侧识别时使用。你也可以导入 SRT 或 VTT 字幕，手动调整分段。</p>
+        <h2>本机片库</h2>
+        <p>拾帧将你从相册选中的视频复制到片库。视频副本、封面、字幕、分段时间、编辑记录和练习进度都保存在设备上。分段和可选的 Apple 语音识别均在本机运行。你也可以选择导入 SRT / VTT 字幕文件，或手动输入字幕。</p>
 
-        <h2>AI 导入会发送哪些内容</h2>
-        <ul>
-          <li><strong>转录字幕。</strong>App 分段发送视频中的音频，生成带时间戳的字幕。相邻片段略有重叠，合起来可能包含整段视频的讲话。</li>
-          <li><strong>分析画面。</strong>App 发送最多八张静帧及其时间戳，用于判断该处正在讲解的内容。静帧中出现的人脸、文字等也可能被处理。</li>
-          <li><strong>生成分段。</strong>App 发送视频时长、带时间戳的字幕句子，以及已有的画面观察结果，用于建议分段位置和标题。</li>
-        </ul>
-        <p>完整视频文件保留在设备上。视频可能含有他人的声音、面容或个人信息，请只对你有权分享的内容授权 AI 导入。</p>
+        <h2>权限与删除</h2>
+        <p>可在「设置 → 隐私与安全性 → 语音识别」调整权限。关闭权限后，你仍可分段、播放、编辑台词和导入字幕。</p>
+        <p>删除项目会移除本机的视频副本、封面、字幕、编辑记录及相关缓存。相册中的原视频和字幕源文件仍由你管理。删除 App 会移除本机片库。设备备份可在设备或备份服务设置中管理。</p>
 
-        <h2>哪些服务会处理 AI 请求</h2>
-        <p>我们的 Fains 网关运行在 Cloudflare 上，通常将每项任务所需的内容发送给 OpenAI。如果这条线路不可用或请求失败，同一份内容也可能发送给 OpenRouter 及其选择的模型服务商。目前符合条件的服务商包括处理画面和字幕分段的 Google Vertex AI，以及处理音频转录的 DeepInfra、Prime Intellect 或 Groq。这些服务可能在你所在国家或地区以外处理信息。</p>
-        <p>我们不会主动选择共享你的 AI 输入或输出用于训练模型。对于画面分析和字幕分段，OpenAI 标准 API 的防滥用日志可能包含输入和输出，通常最多保留 30 天。如果法律要求延长，或为保护其服务或他人免受伤害而确有合理必要，OpenAI 可能延长留存。对于音频转录接口，OpenAI 列明不保留防滥用日志或应用状态。被标记为疑似含有儿童性虐待材料的图像可能保留以供人工复核及履行法定义务。<a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI 数据控制说明</a></p>
-        <p>使用 OpenRouter 时，网关要求使用零数据留存端点，并禁止模型服务商收集数据。处理中的临时内存缓存和依法进行的安全处理仍可能发生。<a href="https://openrouter.ai/docs/guides/features/zdr">OpenRouter 留存说明</a></p>
+        <div class="contact">
+          <h2>联系</h2>
+          <p>如果你有隐私问题，或希望查阅、更正或删除相关信息，可发邮件联系我们。我们使用你自愿提供的邮箱地址和内容处理请求，并在处理请求或履行法律义务所需期间保留。</p>
+          <a class="email" href="mailto:928669937@qq.com?subject=Reelpetal%20privacy">928669937@qq.com</a>
+        </div>
 
-        <h2>验证和运行记录</h2>
-        <p>拾帧通过 Apple App Attest 验证 App 安装。网关保留安装验证凭证和验证计数，以便验证后续请求。为防止滥用、控制用量和排查故障，服务会处理连接信息、请求编号、时间、操作名称、处理状态及使用量计数。每日配额记录在最后一次活动约 48 小时后安排清除。网关的数据库和应用日志不保存音频、静帧、字幕或 AI 结果。我们不出售这些信息，也不用于广告。</p>
-
-        <h2>撤回同意和删除</h2>
-        <p>开始 AI 导入前，你可以关闭同意开关、改选「本地综合分割」或取消。导入中可以点「停止 AI 处理」停止后续上传。服务商已收到的请求可能继续完成，已接收的数据仍适用前述留存规则。下一次导入需要重新同意。你可以继续使用本地播放、分割和字幕编辑。</p>
-        <p>在片库中删除项目会移除保存的视频副本、项目记录，以及该项目在本机的 AI 转录和画面分析缓存。相册或文件里的原件由你自行管理。删除 App 会移除本地项目数据。已有的设备备份可通过设备或备份服务商管理。</p>
-        <div class="contact"><h2>联系我们</h2><p>如果你想了解本政策，或请求查阅、更正、删除开发者持有的信息，可以联系 App Store 所列的拾帧开发者。如知道请求日期或编号，可一并提供以便查找运行记录。请避免在邮件中附上私人视频。</p><a class="email" href="mailto:928669937@qq.com?subject=Reelpetal%20privacy">928669937@qq.com</a></div>
+        <details>
+          <summary>早期 TestFlight 版本</summary>
+          <p>如果你在早期内部测试版使用过可选的云端处理，当时发送的数据仍适用<a href="https://github.com/fans0505/policy/blob/afc767eb8b9386ace388f8deb995132f026bada6/reelpetal_privacy_policy.html">当时的隐私政策</a>。如需查询相关记录，欢迎联系我们。大致日期或请求编号有助于查找。</p>
+        </details>
       </div>
-
       <div data-lang="zh-Hant" lang="zh-Hant" hidden>
         <header><h1>隱私政策</h1><p class="meta">Reelpetal · 2026 年 12 月 5 日</p></header>
-        <p class="note">Reelpetal 預設使用本機分割。你可以在裝置上匯入影片、分段和練習。每次選擇 AI 智慧分割時，App 都會先徵求本次同意，再向外部服務傳送這部影片的相關內容。</p>
+        <p class="note">Reelpetal 在裝置上處理影片。App Store 版不透過 App 收集資料。</p>
 
         <h2>本機影片庫</h2>
-        <p>Reelpetal 會將你選取的影片複製到 App。影片、封面、字幕、時間戳記、編輯內容和練習進度會儲存在裝置上的影片庫。AI 匯入也會在裝置上快取已完成的轉錄和畫面分析結果，方便繼續使用。本機分割會在裝置上分析聲音和畫面變化。選用的 Apple 語音辨識僅在裝置支援本機辨識時使用。你也可以匯入 SRT 或 VTT 字幕，手動調整分段。</p>
+        <p>Reelpetal 會將你從相簿選取的影片複製到影片庫。影片副本、封面、字幕、分段時間、編輯紀錄與練習進度都儲存在裝置上。影片分段與選用的 Apple 語音辨識均在本機執行。你也可以選取 SRT / VTT 字幕檔匯入，或手動輸入字幕。</p>
 
-        <h2>AI 匯入會傳送哪些內容</h2>
-        <ul>
-          <li><strong>轉錄字幕。</strong>App 分段傳送影片中的音訊，產生附有時間戳記的字幕。相鄰片段略有重疊，合起來可能包含整部影片的談話。</li>
-          <li><strong>分析畫面。</strong>App 會傳送最多八張靜態影格及其時間戳記，用來判斷該處正在講解的內容。影格中出現的人臉、文字等也可能被處理。</li>
-          <li><strong>產生分段。</strong>App 會傳送影片長度、附有時間戳記的字幕句子，以及已有的畫面觀察結果，用來建議分段位置和標題。</li>
-        </ul>
-        <p>完整影片檔案保留在裝置上。影片可能含有他人的聲音、面容或個人資料，請只對你有權分享的內容授權 AI 匯入。</p>
+        <h2>權限與刪除</h2>
+        <p>你可以在「設定 → 隱私權與安全性 → 語音辨識」調整權限。關閉權限後，仍可分段、播放、編輯台詞及匯入字幕。</p>
+        <p>刪除專案會移除本機的影片副本、封面、字幕、編輯紀錄及相關快取。相簿中的原始影片和字幕來源檔案仍由你管理。刪除 App 會移除本機影片庫。裝置備份可在裝置或備份服務設定中管理。</p>
 
-        <h2>哪些服務會處理 AI 請求</h2>
-        <p>我們的 Fains 閘道運行於 Cloudflare，通常會將每項任務所需的內容傳送給 OpenAI。如果這條路線無法使用或請求失敗，同一份內容也可能傳送給 OpenRouter 及其選擇的模型服務商。目前符合條件的服務商包括處理畫面和字幕分段的 Google Vertex AI，以及處理音訊轉錄的 DeepInfra、Prime Intellect 或 Groq。這些服務可能在你所在國家或地區以外處理資料。</p>
-        <p>我們不會主動選擇分享你的 AI 輸入或輸出用於訓練模型。對於畫面分析和字幕分段，OpenAI 標準 API 的防濫用紀錄可能包含輸入和輸出，通常最多保留 30 天。如果法律要求延長，或為保護其服務或他人免受傷害而確有合理必要，OpenAI 可能延長留存。對於音訊轉錄端點，OpenAI 列明不保留防濫用紀錄或應用程式狀態。被標記為疑似含有兒童性虐待材料的圖像可能被保留，以供人工複核及履行法定義務。<a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI 資料控制說明</a></p>
-        <p>使用 OpenRouter 時，閘道要求使用零資料留存端點，並禁止模型服務商收集資料。處理中的暫時記憶體快取和依法進行的安全處理仍可能發生。<a href="https://openrouter.ai/docs/guides/features/zdr">OpenRouter 留存說明</a></p>
+        <div class="contact">
+          <h2>聯絡</h2>
+          <p>如有隱私問題，或想查閱、更正或刪除相關資料，歡迎寄信給我們。我們使用你自願提供的電子郵件地址和內容處理請求，並在處理請求或履行法律義務所需期間保留。</p>
+          <a class="email" href="mailto:928669937@qq.com?subject=Reelpetal%20privacy">928669937@qq.com</a>
+        </div>
 
-        <h2>驗證和運行紀錄</h2>
-        <p>Reelpetal 透過 Apple App Attest 驗證 App 安裝。閘道會保留安裝驗證憑證和驗證計數，以便驗證後續請求。為防止濫用、控制用量及排查故障，服務會處理連線資訊、請求編號、時間、操作名稱、處理狀態和使用量計數。每日配額紀錄會在最後一次活動約 48 小時後安排清除。閘道的資料庫和應用程式紀錄不會儲存音訊、影格、字幕或 AI 結果。我們不出售這些資料，也不用於廣告。</p>
-
-        <h2>撤回同意和刪除</h2>
-        <p>開始 AI 匯入前，你可以關閉同意開關、改選本機分割或取消。匯入中可選擇「停止 AI 处理」停止後續上傳。服務商已收到的請求可能繼續完成，已接收的資料仍適用前述留存規則。下次匯入需要再次同意。你可以繼續使用本機播放、分割和字幕編輯。</p>
-        <p>從影片庫中刪除專案會移除儲存的影片副本、專案紀錄，以及該專案在裝置上的 AI 轉錄與畫面分析快取。相簿或「檔案」中的原件由你自行管理。刪除 App 會移除本機專案資料。現有的裝置備份可透過裝置或備份服務商管理。</p>
-        <div class="contact"><h2>聯絡我們</h2><p>如對本政策有疑問，或希望查閱、更正或刪除開發者持有的資料，可以聯絡 App Store 所列的 Reelpetal 開發者。如知道請求日期或編號，可一併提供，以便查找運行紀錄。請避免在郵件中附上私人影片。</p><a class="email" href="mailto:928669937@qq.com?subject=Reelpetal%20privacy">928669937@qq.com</a></div>
+        <details>
+          <summary>早期 TestFlight 版本</summary>
+          <p>若你曾在早期內部測試版使用選用的雲端處理，當時傳送的資料仍適用<a href="https://github.com/fans0505/policy/blob/afc767eb8b9386ace388f8deb995132f026bada6/reelpetal_privacy_policy.html">當時的隱私政策</a>。如需查詢相關紀錄，歡迎與我們聯絡。大約的日期或請求編號有助於查找。</p>
+        </details>
       </div>
     </article>
   </main>
