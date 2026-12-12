@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>inme · Support / 帮助与支持</title>
+<style>
+:root { color-scheme: light dark; --bg: #faf9f6; --ink: #201f26; --soft: #625f6b;
+        --accent: #6043a6; --line: #dcd8e3; --tint: #eeebf9 }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141319; --ink: #f6f4fa; --soft: #b9b4c9; --accent: #c6b3ff;
+          --line: #3b3649; --tint: #282338 }
+}
+body { margin: 0; background: var(--bg); color: var(--ink);
+       font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+       overflow-wrap: anywhere }
+main, nav { max-width: 43rem; margin: auto; padding-inline: 6vw }
+header { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line) }
+nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: .2rem 1.3rem; font-size: .95rem }
+nav b { margin-right: auto; font-size: 1.5rem; letter-spacing: -.05em }
+a { color: var(--accent); text-underline-offset: .2em }
+nav b small { font-size: .76rem; color: var(--soft); letter-spacing: 0; font-weight: 500 }
+nav a, footer a { padding-block: .75rem }
+article { padding: clamp(2rem, 6vw, 4rem) 0; scroll-margin-top: 5rem }
+article:lang(zh) { line-height: 1.85 }
+@media screen {
+  #zh:not(:target), #zh:target ~ #en { display: none }
+}
+h1, h2 { text-wrap: balance; line-height: 1.23; letter-spacing: -.02em }
+h1 { font-size: clamp(2rem, 7vw, 3rem); margin: 0 }
+h1 + p { margin: .75rem 0 1.75rem; font-size: .95rem; color: var(--soft) }
+h1 + p + p { background: var(--tint); padding: 1.25rem; border-radius: 1rem }
+h2 { margin: 2.1rem 0 .8rem; font-size: 1.35rem; break-after: avoid }
+p { margin: .8rem 0 }
+footer { margin-top: 2rem; padding-top: .5rem; border-top: 1px solid var(--line) }
+@media print {
+  header { display: none }
+  body { --soft: #333; --accent: #111; --tint: #eee; background: white; color: black; font-size: 11pt }
+  main { max-width: none; padding: 0 }
+  article + article { break-before: page }
+}
+</style>
+</head>
+<body>
+<header><nav aria-label="Language / 语言"><b>inme <small>1.0.7</small></b>
+<a href="#en" lang="en">English</a><a href="#zh" lang="zh-Hans">简体中文</a>
+</nav></header>
+<main>
+<article id="zh" lang="zh-Hans">
+<h1>帮助与支持</h1>
+<p>inme · <a href="mailto:928669937@qq.com?subject=inme">928669937@qq.com</a></p>
+<p>遇到问题时，请告诉我们你看到了什么、App 版本和 iOS 版本。无需发送私人选择、信件或付款资料。</p>
+<h2>如何关闭「分享内容选择」？</h2>
+<p>首次使用时，点开「隐私政策」，在顶部关闭开关。之后可以在 inme 的「设置」中随时更改。关闭后仍可正常阅读、购买或恢复会员权益。</p>
+<h2>如何恢复会员？</h2>
+<p>确认 App Store 登录的是购买时的 Apple 账户，在 inme 的「设置」中点「恢复购买」。故事记录和寄给自己的信保存在本机，恢复购买只恢复有效的会员权益。</p>
+<h2>如何取消续订？</h2>
+<p>在 iPhone「设置」中轻点你的姓名，打开「订阅」，选择 inme。删除 App 不会取消订阅。<a href="https://support.apple.com/zh-cn/118428">查看 Apple 的操作步骤</a></p>
+<h2>没有收到提醒？</h2>
+<p>打开 inme 的「设置」→「通知设置」，检查是否已允许通知。也可以在系统设置中查看专注模式是否静音了提醒。</p>
+<footer>
+<a href="inme_privacy_policy.html#zh">隐私政策</a>
+<a href="inme_user_agreement.html#zh">使用条款</a>
+<a href="inme_payment_agreement.html#zh">付费协议</a>
+</footer>
+</article>
+<article id="en" lang="en">
+<h1>Support</h1>
+<p>inme · <a href="mailto:928669937@qq.com?subject=inme">928669937@qq.com</a></p>
+<p>When you email us, include what happened and your app and iOS versions. Please leave out personal choices, letters and payment details.</p>
+<h2>How do I switch off sharing?</h2>
+<p>Open the Privacy Policy on the welcome screen and turn off “Share content choices” at the top. You can also change this in inme’s Settings at any time. Reading, purchases and membership access still work with sharing off.</p>
+<h2>How do I restore my membership?</h2>
+<p>Use the Apple Account you purchased with in the App Store. In inme, open Settings and tap Restore purchases. This restores active membership access. Reading history and letters stay on the original device.</p>
+<h2>How do I cancel renewal?</h2>
+<p>In iPhone Settings, tap your name, open Subscriptions and select inme. Deleting the app does not cancel a subscription. <a href="https://support.apple.com/en-us/118428">See Apple’s instructions</a>.</p>
+<h2>Why did I miss a reminder?</h2>
+<p>In inme, open Settings → Notification settings. Check that notifications are allowed. In iOS Settings, check whether a Focus is silencing alerts.</p>
+<footer>
+<a href="inme_privacy_policy.html#en">Privacy Policy</a>
+<a href="inme_user_agreement.html#en">Terms of Use</a>
+<a href="inme_payment_agreement.html#en">Payment Agreement</a>
+</footer>
+</article>
+</main>
+</body>
+</html>
